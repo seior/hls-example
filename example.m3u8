@@ -1,0 +1,19 @@
+#EXTM3U
+#EXT-X-VERSION:3
+
+# --- Audio Tracks (Fake Languages) ---
+# Gue set beda bahasa (en, id, jp) biar muncul di menu VLC
+
+# Track 1: Low (Kita anggep English)
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="audio",LANGUAGE="en",NAME="Low Quality (64k)",DEFAULT=NO,AUTOSELECT=YES,URI="64k.m3u8"
+
+# Track 2: Mid (Kita anggep Indo) -> Gue set DEFAULT=YES biar start dari sini
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="audio",LANGUAGE="id",NAME="Mid Quality (128k)",DEFAULT=YES,AUTOSELECT=YES,URI="128k.m3u8"
+
+# Track 3: High (Kita anggep Japan)
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="audio",LANGUAGE="jp",NAME="High Quality (256k)",DEFAULT=NO,AUTOSELECT=YES,URI="256k.m3u8"
+
+# --- Main Stream ---
+# Cukup satu entry aja buat nge-link ke grup audio di atas
+#EXT-X-STREAM-INF:BANDWIDTH=128000,CODECS="mp4a.40.2",AUDIO="audio"
+128k.m3u8
